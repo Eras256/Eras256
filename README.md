@@ -9,31 +9,25 @@ Based in Mexico.
 
 ## What I'm building
 
-**[Nirium](https://nirium.xyz):** signed receipts for what the ledger can't
-show: what a payment was for, the payments a policy refused, and who stands
+**[Nirium](https://nirium.xyz):** on Stellar, signed receipts for what the
+ledger can't show: what a payment was for, the payments a policy refused, and who stands
 behind each record. Plus x402 payments: charge or pay per request in USDC, with
 an optional policy that can refuse a payment before it is signed. For apps,
 backends and AI agents. Open source and non-custodial: the user's own key signs
 every payment. I co-founded it with
 [Monserrat Mendoza](https://github.com/M0nsxx).
 
-- Networks: live on Stellar mainnet, with first versions on Solana, Avalanche,
-  Base and Arbitrum. [What works where](https://nirium.xyz/chains).
 - Check any receipt, no account needed:
   [nirium.xyz/verify](https://nirium.xyz/verify).
 - Receipts can carry a second, post-quantum signature (ML-DSA-65, NIST FIPS
   204). Our own test receipts, on mainnet, are in
   [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md).
-- Stellar packages: [`nirium`](https://www.npmjs.com/package/nirium) (npm and
+- Packages: [`nirium`](https://www.npmjs.com/package/nirium) (npm and
   [PyPI](https://pypi.org/project/nirium/)),
   [`nirium-cli`](https://www.npmjs.com/package/nirium-cli),
   [`nirium-mcp`](https://www.npmjs.com/package/nirium-mcp) and
   [`nirium-pollar-adapter`](https://www.npmjs.com/package/nirium-pollar-adapter).
-- Other networks: [`nirium-solana`](https://www.npmjs.com/package/nirium-solana),
-  [`nirium-avalanche`](https://www.npmjs.com/package/nirium-avalanche),
-  [`nirium-base`](https://www.npmjs.com/package/nirium-base) and
-  [`nirium-arbitrum`](https://www.npmjs.com/package/nirium-arbitrum).
-- Code: [github.com/nirium-protocol](https://github.com/nirium-protocol).
+- Code: [nirium-protocol/nirium](https://github.com/nirium-protocol/nirium).
 - Two Stellar Community Fund Instawards, both paid on-chain
   ([May](https://stellar.expert/explorer/public/tx/fd0f7469ae78b76ca5c4186cd7e1b24c081c407758a92cff3a56f376d01e91d1),
   [July](https://stellar.expert/explorer/public/tx/7784ad6eb2b27ace75ce2fe4b7290fb1b8241da425331bfbda2e939b47759b7e)).
@@ -93,7 +87,7 @@ every payment. I co-founded it with
   ([remesa-liquidez#50](https://github.com/Edgadafi/remesa-liquidez/pull/50)).
 - **SafeTrust:** optional reason and evidence on escrow disputes and resolutions
   ([dApp-SafeTrust#622](https://github.com/safetrustcr/dApp-SafeTrust/pull/622)).
-- **gold-402:** a directory entry for Nirium on Base
+- **gold-402:** a directory entry for Nirium
   ([#568](https://github.com/Haustorium12/gold-402/pull/568)).
 - **OpenZeppelin:** a shared mainnet facilitator was down for 32 days. I
   reported it and confirmed the fix with a real payment, not just a 200
