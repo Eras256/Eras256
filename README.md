@@ -10,8 +10,8 @@ Based in Mexico.
 ## What I'm building
 
 **[Nirium](https://nirium.xyz):** on Stellar, signed receipts for what the
-ledger can't show: what a payment was for, the payments a policy refused, and who stands
-behind each record. Plus x402 payments: charge or pay per request in USDC, with
+ledger can't show: what a payment was for, the payments a policy refused, and which key
+stands behind each record. Plus x402 payments: charge or pay per request in USDC, with
 an optional policy that can refuse a payment before it is signed. For apps,
 backends and AI agents. Open source and non-custodial: the user's own key signs
 every payment. I co-founded it with
@@ -33,13 +33,13 @@ every payment. I co-founded it with
   [July](https://stellar.expert/explorer/public/tx/7784ad6eb2b27ace75ce2fe4b7290fb1b8241da425331bfbda2e939b47759b7e)).
 - Every claim, with its transaction hash:
   [EVIDENCE.md](https://github.com/nirium-protocol/nirium/blob/main/EVIDENCE.md).
-- Open to outside contributors: 46 pull requests from people outside the
-  team merged so far, through Stellar Wave (Drips) and GrantFox
-  ([live list](https://nirium.xyz/stats)).
+- Open to outside contributors: 52 pull requests from people outside the
+  team merged as of 24 Dec 2026, through Stellar Wave (Drips) and GrantFox
+  ([live list](https://nirium.xyz/proof)).
 
 ## Open source, with links you can check
 
-**35 pull requests merged into projects I don't maintain**:
+**38 pull requests merged into projects I don't maintain**:
 [see them all](https://github.com/search?q=author%3AEras256%20is%3Apr%20is%3Amerged%20repo%3Ax402-foundation/x402%20repo%3Astellar/stellar-dev-skill%20repo%3Astellar/stellar-mpp-sdk%20repo%3Aotter-sec/anchor%20repo%3Awevm/viem%20repo%3ATrustless-Work/agentic-escrow-research%20repo%3ASorobanAgents/agentrail%20repo%3Apollar-xyz/pollar-apps%20repo%3Aava-labs/libevm%20repo%3AShamba-Records-Limited/microvault%20repo%3AEdgadafi/remesa-liquidez%20repo%3Asafetrustcr/dApp-SafeTrust%20repo%3AHaustorium12/gold-402&type=pullrequests).
 
 - **x402 (the HTTP payments protocol), 6 merged:** closed a gap that let
@@ -55,12 +55,14 @@ every payment. I co-founded it with
   ([#3336](https://github.com/x402-foundation/x402/pull/3336)) and documented
   an unsupported Stellar setting where it is configured
   ([#3339](https://github.com/x402-foundation/x402/pull/3339)).
-- **Stellar, 9 merged:** production patterns for x402 and MPP in the official
+- **Stellar, 11 merged:** production patterns for x402 and MPP in the official
   Stellar dev skill ([#97](https://github.com/stellar/stellar-dev-skill/pull/97),
   merged after about 16 review rounds), a correction to its own MPP
   production claim ([#150](https://github.com/stellar/stellar-dev-skill/pull/150)),
-  and a fix for two invalid mainnet constants in the MPP SDK
-  ([#69](https://github.com/stellar/stellar-mpp-sdk/pull/69)).
+  a fix for two invalid mainnet constants in the MPP SDK
+  ([#69](https://github.com/stellar/stellar-mpp-sdk/pull/69)), and Nirium's receipt
+  skills in the community skills catalog
+  ([#216](https://github.com/stellar/stellar-dev-skill/pull/216)).
 - **Ava Labs libevm:** ML-DSA-65 test vectors from a second, independent
   implementation, merged into the branch of their proposed post-quantum
   signature precompile, which is not active on any network
@@ -76,9 +78,10 @@ every payment. I co-founded it with
 - **Pollar, 2 merged:** a demo app for paying x402 APIs from a Pollar
   social-login wallet ([#30](https://github.com/pollar-xyz/pollar-apps/pull/30))
   and its follow-up fixes ([#37](https://github.com/pollar-xyz/pollar-apps/pull/37)).
-- **AgentRail, 2 merged:** optional public receipts for agent spends and
-  proof-of-task ([#68](https://github.com/SorobanAgents/agentrail/pull/68)), and an
-  opt-in `--receipt` flag in their demo ([#70](https://github.com/SorobanAgents/agentrail/pull/70)).
+- **AgentRail, 3 merged:** optional public receipts for agent spends and
+  proof-of-task ([#68](https://github.com/SorobanAgents/agentrail/pull/68)), an
+  opt-in `--receipt` flag in their demo ([#70](https://github.com/SorobanAgents/agentrail/pull/70)),
+  and receipts on by default for pipeline spends ([#123](https://github.com/SorobanAgents/agentrail/pull/123)).
 - **Shamba Records:** optional signed records of the loan terms a borrower
   accepted, merged into their testnet branch
   ([microvault#261](https://github.com/Shamba-Records-Limited/microvault/pull/261)).
